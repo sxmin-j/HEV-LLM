@@ -1,0 +1,4 @@
+model,threshold_dev,entailment_index,label_order,balanced_accuracy,accuracy,macro_f1,recall_consistent,recall_inconsistent,tn,fp,fn,tp
+MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli,0.0009809850016608834,0,"{""0"": ""entailment"", ""1"": ""neutral"", ""2"": ""contradiction""}",0.8200000000000001,0.82,0.8164014687882497,0.96,0.68,34,16,2,48
+roberta-large-mnli,0.029218602925539017,2,"{""0"": ""CONTRADICTION"", ""1"": ""NEUTRAL"", ""2"": ""ENTAILMENT""}",0.74,0.74,0.7390606182256123,0.68,0.8,40,10,16,34
+cross-encoder/nli-deberta-v3-base,0.0002203547628596425,1,"{""0"": ""contradiction"", ""1"": ""entailment"", ""2"": ""neutral""}",0.7,0.7,0.6782496782496782,0.96,0.44,22,28,2,48

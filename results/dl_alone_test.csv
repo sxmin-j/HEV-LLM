@@ -1,0 +1,2 @@
+configuration,n,strict_accuracy,macro_f1,unresolved_rate
+DL classifier alone,2732,0.9912,0.9891,0.0

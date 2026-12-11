@@ -1,0 +1,51 @@
+{
+  "table11_reproduced": {
+    "dl": 2802,
+    "premise": 685,
+    "nli": 76,
+    "total_rounds": 4990
+  },
+  "round_overlap": {
+    "premise_fail": 685,
+    "premise_and_dl": 656,
+    "premise_only": 29,
+    "nli_fail": 76,
+    "nli_and_dl": 36,
+    "nli_only": 40
+  },
+  "image_overlap": {
+    "dl_any": 1607,
+    "premise_any": 592,
+    "premise_no_dl": 0,
+    "nli_any": 71,
+    "nli_no_dl": 3,
+    "any_signal": 1610,
+    "any_signal_no_dl": 3
+  },
+  "llm_rounds": {
+    "C1": 2732,
+    "C2": 5196,
+    "C5": 4990
+  },
+  "status_counts": {
+    "C2": {
+      "resolved": 1882,
+      "unresolved": 847,
+      "api_failure": 3
+    },
+    "C5": {
+      "resolved": 2119,
+      "unresolved": 611,
+      "api_failure": 2
+    }
+  },
+  "dl_alone_test": {
+    "n": 2732,
+    "accuracy": 0.9912,
+    "macro_f1": 0.9891
+  },
+  "dl_on_resolved_subset_C5": {
+    "n": 2119,
+    "accuracy": 0.9939
+  }
+}

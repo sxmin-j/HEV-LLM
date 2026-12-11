@@ -1,0 +1,11 @@
+,Bacterial Spot,Early Blight,Healthy,Late Blight,Leaf Mold,Septoria Leaf Spot,Spider Mites,Target Spot,Tomato Mosaic Virus,Tomato Yellow Leaf Curl Virus
+Bacterial Spot,318,0,0,0,0,0,0,1,0,0
+Early Blight,0,141,0,4,0,0,0,5,0,0
+Healthy,0,0,239,0,0,0,0,0,0,0
+Late Blight,0,0,1,283,2,0,0,0,0,0
+Leaf Mold,0,0,0,0,142,0,1,0,0,0
+Septoria Leaf Spot,4,0,0,0,1,257,0,3,0,0
+Spider Mites,0,0,0,1,0,0,250,0,0,0
+Target Spot,0,0,1,1,0,0,0,209,0,0
+Tomato Mosaic Virus,0,0,0,0,0,0,0,0,56,0
+Tomato Yellow Leaf Curl Virus,1,0,0,0,0,0,0,0,0,810
